@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "OctoShield  Cybersecurity Multitask Defender",
+  "version": "1.0",
+  "description": "Paste email, password, or URL to get instant risk flags and Gen-Z styled fixes.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon.png",
+      "48": "assets/icon.png",
+      "128": "assets/icon.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

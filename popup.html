@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>OctoShield</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>OctoShield</h1>
+  </header>
+
+  <!-- Three buttons -->
+  <nav class="tabs">
+    <button data-tab="email" class="active">Email</button>
+    <button data-tab="password">Password</button>
+    <button data-tab="url">URL</button>
+  </nav>
+
+  <!-- Email section -->
+  <section id="email" class="tab active">
+    <textarea id="emailInput" placeholder="Paste email text..."></textarea>
+    <button id="checkEmail">Verify Email</button>
+    <div id="emailResult" class="result"></div>
+  </section>
+
+  <!-- Password section -->
+  <section id="password" class="tab">
+    <input id="passwordInput" type="password" placeholder="Enter password..." />
+    <button id="checkPassword">Check Password</button>
+    <div id="passwordResult" class="result"></div>
+  </section>
+
+  <!-- URL section -->
+  <section id="url" class="tab">
+    <input id="urlInput" type="text" placeholder="Paste URL..." />
+    <button id="checkURL">Inspect URL</button>
+    <div id="urlResult" class="result"></div>
+  </section>
+
+  <footer>
+    <small>Passwords never leave your device , OctoShield keeps it .</small>
+  </footer>
+
+  <script src="utils/email.js"></script>
+  <script src="utils/password.js"></script>
+  <script src="utils/url.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

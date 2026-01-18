@@ -1,0 +1,109 @@
+body {
+  font-family: "Poppins", sans-serif;
+  width: 360px;
+  margin: 0;
+  padding: 12px;
+  background: #f0f9ff;
+  color: #0f172a;
+}
+
+header h1 {
+  text-align: center;
+  font-size: 22px;
+  color: #1e3a8a;
+}
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #3b82f6;
+  color: #fff;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #1e40af;
+}
+
+.tab {
+  display: none;
+}
+
+.tab.active {
+  display: block;
+}
+
+textarea, input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border: 2px solid #3b82f6;
+  border-radius: 6px;
+}
+
+button {
+  margin-top: 8px;
+  padding: 8px;
+  width: 100%;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+.result {
+  margin-top: 8px;
+  padding: 8px;
+  border-radius: 6px;
+  background: #eff6ff;
+  font-size: 14px;
+}
+
+.result-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.risk-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.evidence-block, .fixes-block {
+  margin-top: 8px;
+}
+
+.evidence-block h4, .fixes-block h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: #3b82f6; /* bright blue accent */
+}
+
+.evidence-block ul, .fixes-block ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 13px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
